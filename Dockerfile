@@ -1,10 +1,10 @@
-ARG GRAFANA_VERSION="13.3.3"
+ARG GRAFANA_VERSION="13.4.0"
 FROM grafana/grafana:${GRAFANA_VERSION}
 USER root
 ARG GF_INSTALL_IMAGE_RENDERER_PLUGIN="false"
 ARG GF_INSTALL_PLUGINS="true"
 ENV GF_PATHS_PLUGINS="/var/lib/grafana-plugins"
-LABEL version="13.3.3.20261208"
+LABEL version="13.4.0.20261208"
 LABEL release="grafana-custom"
 LABEL maintainer="marcinbojko"
 SHELL ["/bin/ash", "-euo", "pipefail", "-c"]
